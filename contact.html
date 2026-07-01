@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="UTF-8">
+<script>document.documentElement.className="js";</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact — Aurelia Interiors</title>
+<meta name="description" content="Get in touch with Aurelia Interiors to start your project or book a consultation.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%231C1917'/%3E%3Ctext x='50' y='68' font-family='Georgia,serif' font-size='58' fill='%23D97706' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Josefin+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="logo">AURELI<span>A</span></a>
+    <nav class="nav-links" id="nav-links">
+      <a href="index.html">Home</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="services.html">Services</a>
+      <a href="about.html">About</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <a href="contact.html" class="btn btn-primary desktop-only">Book a Consultation</a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-links">
+        <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="page-hero">
+    <div class="container">
+      <p class="eyebrow">Contact</p>
+      <h1>Let's Start a Conversation</h1>
+      <p>Tell us a little about your project and we'll follow up within one business day to arrange a complimentary discovery call.</p>
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Home</a>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6l6 6-6 6"/></svg>
+        <span>Contact</span>
+      </nav>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="split" style="align-items:flex-start;">
+
+        <div data-reveal>
+          <form id="contact-form" novalidate>
+            <div class="form-status success" role="status" tabindex="-1">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></svg>
+              <span>Thank you — your message has been sent. We'll be in touch within one business day.</span>
+            </div>
+            <div class="field-row">
+              <div class="field">
+                <label for="name">Full Name <span class="required">*</span></label>
+                <input type="text" id="name" name="name" data-validate="required" autocomplete="name">
+                <p class="field-error" role="alert"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg><span></span></p>
+              </div>
+              <div class="field">
+                <label for="email">Email <span class="required">*</span></label>
+                <input type="email" id="email" name="email" data-validate="required email" autocomplete="email">
+                <p class="field-error" role="alert"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg><span></span></p>
+              </div>
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="phone">Phone</label>
+                <input type="tel" id="phone" name="phone" autocomplete="tel">
+                <p class="field-error" role="alert"></p>
+              </div>
+              <div class="field">
+                <label for="project-type">Project Type <span class="required">*</span></label>
+                <select id="project-type" name="project-type" data-validate="required">
+                  <option value="">Select one…</option>
+                  <option value="residential">Residential Design</option>
+                  <option value="commercial">Commercial Interiors</option>
+                  <option value="styling">Styling &amp; Staging</option>
+                  <option value="consultation">Design Consultation</option>
+                  <option value="other">Other</option>
+                </select>
+                <p class="field-error" role="alert"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg><span></span></p>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="message">Tell Us About Your Project <span class="required">*</span></label>
+              <textarea id="message" name="message" data-validate="required" placeholder="Space, timeline, budget range, style — whatever helps us understand your vision."></textarea>
+              <p class="field-error" role="alert"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg><span></span></p>
+            </div>
+
+            <button type="submit" class="btn btn-accent btn-block">Send Message</button>
+          </form>
+        </div>
+
+        <aside data-reveal>
+          <ul class="info-list">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <div><strong>Studio Address</strong><span>128 Ashworth Lane, Suite 4, Portland, OR 97205</span></div>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1.9.3 1.8.6 2.6a2 2 0 01-.4 2.1L8 9.7a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.4c.8.3 1.7.5 2.6.6a2 2 0 011.7 2z"/></svg>
+              <div><strong>Phone</strong><span>(503) 555-0148</span></div>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+              <div><strong>Email</strong><span>hello@aurelia-interiors.com</span></div>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+              <div><strong>Studio Hours</strong><span>Mon–Fri, 9am–5pm PT (by appointment)</span></div>
+            </li>
+          </ul>
+
+          <div class="social-row">
+            <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
+            <a href="#" aria-label="Pinterest"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M9 17c1-3 1.4-5 1.4-6.5a2.6 2.6 0 015.1.5c0 2-1.1 3.5-2.7 3.5-.8 0-1.4-.4-1.6-1"/></svg></a>
+            <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M15 8h-2a2 2 0 00-2 2v10M9 13h6"/><circle cx="12" cy="12" r="9"/></svg></a>
+          </div>
+
+          <div class="map-art" style="margin-top:var(--space-5);" aria-hidden="true">
+            <svg viewBox="0 0 400 250" width="100%" height="100%" preserveAspectRatio="none">
+              <rect width="400" height="250" fill="#DCD3C6"/>
+              <g stroke="#B8AB93" stroke-width="1.5" fill="none">
+                <line x1="0" y1="60" x2="400" y2="60"/>
+                <line x1="0" y1="140" x2="400" y2="140"/>
+                <line x1="90" y1="0" x2="90" y2="250"/>
+                <line x1="260" y1="0" x2="260" y2="250"/>
+              </g>
+              <circle cx="180" cy="110" r="8" fill="var(--color-accent)"/>
+              <circle cx="180" cy="110" r="16" fill="none" stroke="var(--color-accent)" stroke-width="2" opacity="0.5"/>
+            </svg>
+          </div>
+        </aside>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <p class="logo">AURELI<span>A</span></p>
+        <p>A full-service interior design studio crafting warm, timeless spaces for homes and businesses since 2011.</p>
+        <div class="social-row">
+          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
+          <a href="#" aria-label="Pinterest"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M9 17c1-3 1.4-5 1.4-6.5a2.6 2.6 0 015.1.5c0 2-1.1 3.5-2.7 3.5-.8 0-1.4-.4-1.6-1"/></svg></a>
+          <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M15 8h-2a2 2 0 00-2 2v10M9 13h6"/><circle cx="12" cy="12" r="9"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Studio</h4>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="services.html">Residential Design</a></li>
+          <li><a href="services.html">Commercial Interiors</a></li>
+          <li><a href="services.html">Styling &amp; Staging</a></li>
+          <li><a href="services.html">Consultation</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Stay Updated</h4>
+        <p>Studio news and new projects, occasionally.</p>
+        <form class="newsletter-form">
+          <label class="visually-hidden" for="footer-email">Email address</label>
+          <input id="footer-email" type="email" placeholder="Your email" required>
+          <button type="submit" aria-label="Subscribe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4l16 8-16 8V4z"/></svg></button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year></span> Aurelia Interiors. All rights reserved.</span>
+      <span>Designed with care in-studio.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
