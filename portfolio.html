@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="UTF-8">
+<script>document.documentElement.className="js";</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio — Aurelia Interiors</title>
+<meta name="description" content="Browse residential, commercial, hospitality, and styling projects by Aurelia Interiors.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%231C1917'/%3E%3Ctext x='50' y='68' font-family='Georgia,serif' font-size='58' fill='%23D97706' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Josefin+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="logo">AURELI<span>A</span></a>
+    <nav class="nav-links" id="nav-links">
+      <a href="index.html">Home</a>
+      <a href="portfolio.html" aria-current="page">Portfolio</a>
+      <a href="services.html">Services</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <a href="contact.html" class="btn btn-primary desktop-only">Book a Consultation</a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-links">
+        <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="page-hero">
+    <div class="container">
+      <p class="eyebrow">Portfolio</p>
+      <h1>Selected Projects</h1>
+      <p>A collection of residences, hospitality venues, and commercial spaces designed by the Aurelia studio over the past decade.</p>
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Home</a>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6l6 6-6 6"/></svg>
+        <span>Portfolio</span>
+      </nav>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="filter-bar" role="group" aria-label="Filter projects by category">
+        <button class="filter-btn is-active" data-filter="all" aria-pressed="true">All Projects</button>
+        <button class="filter-btn" data-filter="residential" aria-pressed="false">Residential</button>
+        <button class="filter-btn" data-filter="commercial" aria-pressed="false">Commercial</button>
+        <button class="filter-btn" data-filter="hospitality" aria-pressed="false">Hospitality</button>
+        <button class="filter-btn" data-filter="styling" aria-pressed="false">Styling</button>
+      </div>
+
+      <div class="grid grid-3">
+
+        <div class="project-card" tabindex="0" role="button" aria-haspopup="dialog"
+             data-category="residential" data-title="Belmont Loft"
+             data-desc="A converted industrial loft reimagined with warm oak, brushed brass, and a restrained material palette. Full-service design across 2,200 sq ft.">
+          <div class="art-tile tone-2">
+            <svg viewBox="0 0 400 300" aria-hidden="true"><g fill="none" stroke="rgba(255,255,255,0.5)" stroke-width="2"><rect x="40" y="60" width="320" height="180" rx="4"/><line x1="200" y1="60" x2="200" y2="240"/><circle cx="120" cy="150" r="28"/><circle cx="280" cy="150" r="28"/></g></svg>
+            <div class="tile-label"><span>Residential</span><strong>Belmont Loft</strong></div>
+          </div>
+        </div>
+
+        <div class="project-card" tabindex="0" role="button" aria-haspopup="dialog"
+             data-category="hospitality" data-title="The Ardmore Hotel"
+             data-desc="A 42-room boutique hotel lobby and guest suites, blending regional stone with custom millwork and layered ambient lighting.">
+          <div class="art-tile tone-3">
+            <svg viewBox="0 0 400 300" aria-hidden="true"><g fill="none" stroke="rgba(255,255,255,0.5)" stroke-width="2"><path d="M60 240 L60 120 L200 60 L340 120 L340 240 Z"/><line x1="60" y1="240" x2="340" y2="240"/></g></svg>
+            <div class="tile-label"><span>Hospitality</span><strong>The Ardmore Hotel</strong></div>
+          </div>
+        </div>
+
+        <div class="project-card" tabindex="0" role="button" aria-haspopup="dialog"
+             data-category="commercial" data-title="Northline Studio HQ"
+             data-desc="Office and creative studio for a 40-person team — open collaboration zones balanced with quiet focus rooms and natural materials.">
+          <div class="art-tile tone-4">
+            <svg viewBox="0 0 400 300" aria-hidden="true"><g fill="none" stroke="rgba(255,255,255,0.5)" stroke-width="2"><rect x="70" y="70" width="260" height="160" rx="6"/><line x1="70" y1="150" x2="330" y2="150"/><line x1="150" y1="70" x2="150" y2="150"/><line x1="250" y1="70" x2="250" y2="150"/></g></svg>
+            <div class="tile-label"><span>Commercial</span><strong>Northline Studio HQ</strong></div>
+          </div>
+        </div>
+
+        <div class="project-card" tabindex="0" role="button" aria-haspopup="dialog"
+             data-category="residential" data-title="Willow Creek House"
+             data-desc="A family home renovation centered on a sunlit great room, custom banquette, and a garden-facing primary suite.">
+          <div class="art-tile tone-5">
+            <svg viewBox="0 0 400 300" aria-hidden="true"><g fill="none" stroke="rgba(255,255,255,0.5)" stroke-width="2"><rect x="50" y="90" width="300" height="140" rx="4"/><circle cx="150" cy="160" r="24"/><circle cx="250" cy="160" r="24"/><line x1="50" y1="230" x2="350" y2="230"/></g></svg>
+            <div class="tile-label"><span>Residential</span><strong>Willow Creek House</strong></div>
+          </div>
+        </div>
+
+        <div class="project-card" tabindex="0" role="button" aria-haspopup="dialog"
+             data-category="styling" data-title="Fenwick Showroom Styling"
+             data-desc="Furniture curation and prop styling for a seasonal showroom launch, executed in under three weeks.">
+          <div class="art-tile tone-6">
+            <svg viewBox="0 0 400 300" aria-hidden="true"><g fill="none" stroke="rgba(255,255,255,0.5)" stroke-width="2"><rect x="60" y="80" width="120" height="150" rx="4"/><rect x="220" y="110" width="120" height="120" rx="4"/><circle cx="120" cy="150" r="18"/></g></svg>
+            <div class="tile-label"><span>Styling</span><strong>Fenwick Showroom</strong></div>
+          </div>
+        </div>
+
+        <div class="project-card" tabindex="0" role="button" aria-haspopup="dialog"
+             data-category="commercial" data-title="Solano Café &amp; Bakery"
+             data-desc="A neighborhood café fit-out featuring reclaimed timber, hand-glazed tile, and a custom pastry display millwork piece.">
+          <div class="art-tile tone-1">
+            <svg viewBox="0 0 400 300" aria-hidden="true"><g fill="none" stroke="rgba(255,255,255,0.5)" stroke-width="2"><rect x="80" y="70" width="240" height="160" rx="6"/><line x1="80" y1="130" x2="320" y2="130"/><circle cx="150" cy="180" r="20"/><circle cx="250" cy="180" r="20"/></g></svg>
+            <div class="tile-label"><span>Commercial</span><strong>Solano Café &amp; Bakery</strong></div>
+          </div>
+        </div>
+
+        <div class="project-card" tabindex="0" role="button" aria-haspopup="dialog"
+             data-category="hospitality" data-title="Marlow Rooftop Lounge"
+             data-desc="An open-air rooftop bar and lounge designed for golden-hour views, with weather-resistant textiles and warm brass detailing.">
+          <div class="art-tile tone-4">
+            <svg viewBox="0 0 400 300" aria-hidden="true"><g fill="none" stroke="rgba(255,255,255,0.5)" stroke-width="2"><rect x="60" y="100" width="280" height="130" rx="6"/><path d="M60 100 L200 50 L340 100"/></g></svg>
+            <div class="tile-label"><span>Hospitality</span><strong>Marlow Rooftop Lounge</strong></div>
+          </div>
+        </div>
+
+        <div class="project-card" tabindex="0" role="button" aria-haspopup="dialog"
+             data-category="residential" data-title="Maison V. Residence"
+             data-desc="A Parisian pied-à-terre renovation pairing herringbone oak floors with soft plaster walls and vintage brass fixtures.">
+          <div class="art-tile tone-2">
+            <svg viewBox="0 0 400 300" aria-hidden="true"><g fill="none" stroke="rgba(255,255,255,0.5)" stroke-width="2"><rect x="90" y="60" width="220" height="170" rx="4"/><line x1="90" y1="150" x2="310" y2="150"/><line x1="200" y1="60" x2="200" y2="150"/></g></svg>
+            <div class="tile-label"><span>Residential</span><strong>Maison V. Residence</strong></div>
+          </div>
+        </div>
+
+        <div class="project-card" tabindex="0" role="button" aria-haspopup="dialog"
+             data-category="styling" data-title="Editorial Shoot Styling"
+             data-desc="Set styling and prop sourcing for a print editorial feature on modern heirloom interiors.">
+          <div class="art-tile tone-3">
+            <svg viewBox="0 0 400 300" aria-hidden="true"><g fill="none" stroke="rgba(255,255,255,0.5)" stroke-width="2"><rect x="60" y="90" width="130" height="140" rx="4"/><rect x="210" y="70" width="130" height="160" rx="4"/></g></svg>
+            <div class="tile-label"><span>Styling</span><strong>Editorial Shoot</strong></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section style="background:var(--color-muted);">
+    <div class="container">
+      <div class="cta-band" style="background:linear-gradient(160deg,#2b2620,#433a30 60%,#78716C);" data-reveal>
+        <h2>See Your Project Here Next</h2>
+        <p>Every project starts with a conversation. Let's talk about what you're dreaming up.</p>
+        <div class="btn-group">
+          <a href="contact.html" class="btn btn-accent">Start a Project</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <p class="logo">AURELI<span>A</span></p>
+        <p>A full-service interior design studio crafting warm, timeless spaces for homes and businesses since 2011.</p>
+        <div class="social-row">
+          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
+          <a href="#" aria-label="Pinterest"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M9 17c1-3 1.4-5 1.4-6.5a2.6 2.6 0 015.1.5c0 2-1.1 3.5-2.7 3.5-.8 0-1.4-.4-1.6-1"/></svg></a>
+          <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M15 8h-2a2 2 0 00-2 2v10M9 13h6"/><circle cx="12" cy="12" r="9"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Studio</h4>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="services.html">Residential Design</a></li>
+          <li><a href="services.html">Commercial Interiors</a></li>
+          <li><a href="services.html">Styling &amp; Staging</a></li>
+          <li><a href="services.html">Consultation</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Stay Updated</h4>
+        <p>Studio news and new projects, occasionally.</p>
+        <form class="newsletter-form">
+          <label class="visually-hidden" for="footer-email">Email address</label>
+          <input id="footer-email" type="email" placeholder="Your email" required>
+          <button type="submit" aria-label="Subscribe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4l16 8-16 8V4z"/></svg></button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year></span> Aurelia Interiors. All rights reserved.</span>
+      <span>Designed with care in-studio.</span>
+    </div>
+  </div>
+</footer>
+
+<div class="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+  <div class="lightbox-inner">
+    <div class="lightbox-art art-tile" style="position:relative;">
+      <button class="lightbox-close" aria-label="Close project detail">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <div class="lightbox-body">
+      <p class="eyebrow lightbox-category">Category</p>
+      <h3 id="lightbox-title" class="lightbox-title">Project Title</h3>
+      <p class="lightbox-desc">Project description.</p>
+      <a href="contact.html" class="btn btn-outline">Enquire About a Similar Project</a>
+    </div>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
